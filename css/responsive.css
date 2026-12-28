@@ -1,0 +1,299 @@
+/* Facebook Login Page | Shared responsive styles
+   Load after each page's main stylesheet. */
+
+/* Shared sizing and overflow prevention */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 0;
+}
+
+input,
+select,
+button {
+    max-width: 100%;
+}
+
+/* Correct invalid border-radius declarations in the original styles. */
+.login-box,
+.login-box form .input-group input,
+.login-box form .login-btn,
+.login-box form .reset-pass,
+.login-box .new-account-btn,
+.cus-container,
+.cus-container form .input-group input,
+.cus-container form .auth-actions button,
+.reset-password,
+.reset-password .input-group input,
+.reset-password form button {
+    border-radius: 10px;
+}
+
+.login-box .line {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.login-box .line::before,
+.login-box .line::after {
+    position: static;
+    flex: 1;
+    width: auto;
+    transform: none;
+}
+
+.login-box form .reset-pass {
+    align-items: center;
+}
+
+.cus-container .name-input-box .input-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.cus-container .gender-box .gender-option {
+    min-width: 0;
+    gap: 8px;
+}
+
+.cus-container .auth-actions button {
+    max-width: 100%;
+}
+
+/* Forgot password: allow scrolling on short screens. */
+body:has(.reset-password) {
+    height: auto;
+    min-height: 100vh;
+    padding: 16px;
+}
+
+body:has(.reset-password) main {
+    width: 100%;
+    max-width: 470px;
+    min-height: 0;
+    display: block;
+}
+
+.reset-password {
+    max-width: 100%;
+}
+
+/* Smooth, subtle interaction transitions */
+.login-box .login-btn,
+.login-box .new-account-btn,
+.login-box .reset-pass,
+.cus-container .auth-actions button,
+.reset-password button {
+    transition: background-color 0.2s ease, opacity 0.2s ease,
+                transform 0.2s ease;
+}
+
+/* Small mobile and mobile: up to 480px */
+@media (max-width: 480px) {
+    body:has(.brand-box) main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+        min-height: 100vh;
+        padding: 24px 12px;
+    }
+
+    .brand-box {
+        padding: 0;
+        text-align: center;
+    }
+
+    .brand-box .brand-heading,
+    .brand-heading {
+        font-size: 42px;
+    }
+
+    .brand-box .tagline {
+        font-size: 18px;
+        padding: 8px 0;
+    }
+
+    .login-box {
+        max-width: 400px;
+        padding: 8px;
+    }
+
+    .login-box form {
+        padding: 8px;
+    }
+
+    .login-box .new-account-btn {
+        width: 85%;
+    }
+
+    body:has(.cus-container) main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 12px;
+        min-height: 100vh;
+    }
+
+    .cus-container {
+        width: 100%;
+        margin: 0 auto 12px;
+    }
+
+    .cus-container .form-container {
+        padding: 12px;
+    }
+
+    .cus-container .form-header .form-title {
+        font-size: 25px;
+    }
+
+    .cus-container .name-input-box,
+    .cus-container .gender-box {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .cus-container .gender-box .gender-option {
+        padding: 12px;
+    }
+
+    .cus-container .dob .dob-selects {
+        gap: 6px;
+    }
+
+    .cus-container .dob .dob-selects select {
+        padding: 12px 2px;
+        font-size: 14px;
+    }
+
+    .cus-container .auth-actions button {
+        width: 100%;
+    }
+
+    .reset-password h2 {
+        font-size: 21px;
+        padding: 10px;
+    }
+
+    body:has(> h1) > h1 {
+        font-size: 1.6rem;
+        text-align: center;
+        padding: 16px;
+    }
+}
+
+/* Small mobile: 320px–374px (and narrower) */
+@media (max-width: 374px) {
+    .brand-box .brand-heading,
+    .brand-heading {
+        font-size: 36px;
+    }
+
+    .brand-box .tagline {
+        font-size: 16px;
+    }
+
+    .login-box .new-account-btn {
+        width: 100%;
+        padding: 12px 6px;
+    }
+
+    .login-box form .reset-pass {
+        padding: 12px 4px;
+    }
+
+    .cus-container .form-container {
+        padding: 10px;
+    }
+
+    .cus-container .dob .dob-selects select {
+        font-size: 12px;
+    }
+}
+
+/* Large mobile: 481px–767px */
+@media (min-width: 481px) and (max-width: 767px) {
+    body:has(.brand-box) main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 24px;
+        min-height: 100vh;
+        padding: 24px;
+    }
+
+    .brand-box {
+        padding: 0;
+        text-align: center;
+    }
+
+    .brand-box .brand-heading,
+    .brand-heading {
+        font-size: 50px;
+    }
+
+    .brand-box .tagline {
+        font-size: 22px;
+    }
+
+    body:has(.cus-container) main {
+        padding: 16px;
+    }
+}
+
+/* Tablet: 768px–1024px */
+@media (min-width: 768px) and (max-width: 1024px) {
+    body:has(.brand-box) main {
+        gap: 16px;
+        padding: 24px;
+    }
+
+    .brand-box {
+        padding: 0 8px 60px;
+    }
+
+    .brand-box .brand-heading {
+        font-size: 50px;
+    }
+
+    .brand-box .tagline {
+        font-size: 22px;
+    }
+
+    .login-box .new-account-btn {
+        width: 75%;
+    }
+}
+
+/* Laptop: 1025px–1440px */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    body:has(.brand-box) main {
+        padding: 24px;
+    }
+}
+
+/* Desktop: 1441px and above */
+@media (min-width: 1441px) {
+    body:has(.brand-box) main {
+        max-width: 1100px;
+        padding: 24px;
+    }
+}
+
+/* Respect reduced-motion preferences. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

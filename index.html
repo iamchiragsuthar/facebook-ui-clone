@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="https://static.xx.fbcdn.net/rsrc.php/y1/r/ay1hV6OlegS.ico" />
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <title>Facebook</title>
+</head>
+
+<body class="login-page">
+
+    <main>
+
+        <div class="brand-box">
+            <h1 class="brand-heading">facebook</h1>
+            <p class="tagline">Connect with friends and the world around you on Facebook.</p>
+        </div>
+
+        <div class="login-box">
+
+            <form onsubmit="return loginUser()">
+
+                <div class="input-group">
+                    <input type="text" name="fbUsername" id="email" placeholder="" required>
+                    <label for="email">Email or phone number</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" name="fbPassword" id="password" placeholder="" required>
+                    <label for="password">Password</label>
+                </div>
+
+                <button class="login-btn" type="submit">Login</button>
+                <a class="reset-pass" href="forgetPassword.html">Forgot password?</a>
+            </form>
+
+            <p class="divider line">or</p>
+
+            <a class="new-account-btn" type="submit" href="createNewAcc.html" target="_blank">Create new account</a>
+
+        </div>
+
+    </main>
+
+
+    <!-- javascript -->
+
+    <script src="./javascript/script.js"></script>
+
+</body>
+
+</html>
